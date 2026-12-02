@@ -4,16 +4,16 @@
   "timezone": "Asia/Seoul",
   "start_at": "2026-12-01T00:00:00+09:00",
   "stop_at": "2026-12-06T18:00:00+09:00",
-  "updated_at": "2026-12-02T08:18:32+09:00",
-  "last_attempt_at": "2026-12-02T08:18:32+09:00",
+  "updated_at": "2026-12-03T08:41:13+09:00",
+  "last_attempt_at": "2026-12-03T08:41:13+09:00",
   "status": "partial",
-  "message": "12/2 05시 발표 사천 대표 단기예보: 12/5 최저 5℃·최고 15℃, 오전 흐림(30%)·오후 비(80%). 12/1 18시 발표 광역 중기예보: 12/6 오전·오후 비(60%). 6일 사천 기온과 사남면·동서동 시간별 값은 미검증으로 비워 두었습니다.",
+  "message": "12/3 05시 발표 사천 대표 단기예보: 12/5 최저 5℃·최고 13℃, 오전 흐림(30%)·오후 비(60%); 12/6 최저 16℃·최고 21℃, 오전·오후 비(80%·70%). 사남면·동서동 시간별 예보는 공식 원문에서 지역·시각별 값을 검증하지 못해 비워 두었습니다.",
   "locations": {
     "east": {
       "name": "사남면 기준점 · A코스",
       "lat": 35.062881213603,
       "lng": 128.0762872794,
-      "source_area": "사천시 대표 단기예보(12/5); 부산·울산·경남 광역 중기예보(12/6, 세부 면·동 예보 아님)",
+      "source_area": "사천시 대표 단기예보(세부 사남면·동서동 예보 아님)",
       "daily": [
         {
           "date": "2026-12-05",
@@ -21,25 +21,25 @@
           "am_weather": "흐림",
           "pm_weather": "흐리고 비",
           "low": 5,
-          "high": 15,
+          "high": 13,
           "rain_probability": null,
           "am_rain_probability": 30,
-          "pm_rain_probability": 80,
-          "source_url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_day_202612020500_159.pdf",
-          "issued_at": "2026-12-02T05:00:00+09:00"
+          "pm_rain_probability": 60,
+          "source_url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_day_202612030500_159.pdf",
+          "issued_at": "2026-12-03T05:00:00+09:00"
         },
         {
           "date": "2026-12-06",
           "weather": "흐리고 비",
           "am_weather": "흐리고 비",
           "pm_weather": "흐리고 비",
-          "low": null,
-          "high": null,
+          "low": 16,
+          "high": 21,
           "rain_probability": null,
-          "am_rain_probability": 60,
-          "pm_rain_probability": 60,
-          "source_url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_week_202612011800_159.pdf",
-          "issued_at": "2026-12-01T18:00:00+09:00"
+          "am_rain_probability": 80,
+          "pm_rain_probability": 70,
+          "source_url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_day_202612030500_159.pdf",
+          "issued_at": "2026-12-03T05:00:00+09:00"
         }
       ],
       "hourly": []
@@ -48,7 +48,7 @@
       "name": "삼천포 · B코스",
       "lat": 34.93299723,
       "lng": 128.0513003,
-      "source_area": "사천시 대표 단기예보(12/5); 부산·울산·경남 광역 중기예보(12/6, 세부 면·동 예보 아님)",
+      "source_area": "사천시 대표 단기예보(세부 사남면·동서동 예보 아님)",
       "daily": [
         {
           "date": "2026-12-05",
@@ -56,25 +56,25 @@
           "am_weather": "흐림",
           "pm_weather": "흐리고 비",
           "low": 5,
-          "high": 15,
+          "high": 13,
           "rain_probability": null,
           "am_rain_probability": 30,
-          "pm_rain_probability": 80,
-          "source_url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_day_202612020500_159.pdf",
-          "issued_at": "2026-12-02T05:00:00+09:00"
+          "pm_rain_probability": 60,
+          "source_url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_day_202612030500_159.pdf",
+          "issued_at": "2026-12-03T05:00:00+09:00"
         },
         {
           "date": "2026-12-06",
           "weather": "흐리고 비",
           "am_weather": "흐리고 비",
           "pm_weather": "흐리고 비",
-          "low": null,
-          "high": null,
+          "low": 16,
+          "high": 21,
           "rain_probability": null,
-          "am_rain_probability": 60,
-          "pm_rain_probability": 60,
-          "source_url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_week_202612011800_159.pdf",
-          "issued_at": "2026-12-01T18:00:00+09:00"
+          "am_rain_probability": 80,
+          "pm_rain_probability": 70,
+          "source_url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_day_202612030500_159.pdf",
+          "issued_at": "2026-12-03T05:00:00+09:00"
         }
       ],
       "hourly": []
@@ -101,7 +101,14 @@
       "issued_at": "2026-12-01T18:00:00+09:00",
       "retrieved_at": "2026-12-02T08:18:32+09:00",
       "area": "부산·울산·경상남도 광역 육상예보(사천시 포함, 12/6); 사천시 기온 없음"
+    },
+    {
+      "name": "기상청 사천 대표 단기예보",
+      "url": "https://www.weather.go.kr/w/repositary/xml/fct/rpt_wid_day_202612030500_159.pdf",
+      "issued_at": "2026-12-03T05:00:00+09:00",
+      "retrieved_at": "2026-12-03T08:41:13+09:00",
+      "area": "부산지방기상청 육상 단기예보 표의 사천(12/5·6); 세부 면·동 예보 아님"
     }
   ],
-  "last_success_at": "2026-12-02T08:18:32+09:00"
+  "last_success_at": "2026-12-03T08:41:13+09:00"
 }
